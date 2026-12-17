@@ -1,0 +1,19 @@
+.pg{
+  width:min(780px,100% - 28px);
+  margin:0 auto;
+  padding:28px 0 60px;
+}
+.pg .top{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:10px;margin-bottom:18px;flex-wrap:wrap;
+}
+.pg .panel{margin-bottom:16px}
+.pg .panel p.sub{margin:-6px 0 12px}
+.msg{
+  font-size:12px;font-weight:700;
+  margin-top:8px;min-height:18px;
+  transition:color .3s var(--ease);
+}
+.msg.ok{color:var(--accent)}
+.msg.bad{color:var(--danger)}
+.row small{color:var(--muted);font-weight:500;transition:color .3s var(--ease)}
